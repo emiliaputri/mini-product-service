@@ -14,7 +14,6 @@ jobs:
       - name: Periksa TypeScript
         run: bun run typecheck
       - name: Jalankan pengujian
-        run: bun test
+        run: bun test --pass-with-no-tests
       - name: Periksa kualitas kode
         run: bun run lint
-

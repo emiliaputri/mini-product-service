@@ -1,19 +1,19 @@
 {
-  "name": "latihan_pert9",
-  "module": "index.ts",
-  "type": "module",
-  "private": true,
-  "scripts": {
-    "typecheck": "tsc --noEmit",
-    "test": "bun test",
-    "lint": "biome check ."
-  },
-  "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
-    "@types/bun": "latest",
-    "typescript": "^7.0.2"
-  },
-  "peerDependencies": {
-    "typescript": "^7"
-  }
+	"name": "latihan_pert9",
+	"module": "index.ts",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"test": "bun test",
+		"lint": "biome check ."
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.10",
+		"@types/bun": "latest",
+		"typescript": "^7.0.2"
+	},
+	"peerDependencies": {
+		"typescript": "^7"
+	}
 }
