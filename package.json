@@ -4,10 +4,14 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "typecheck": "bun check"
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "lint": "biome check ."
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@biomejs/biome": "^2.6.10",
+    "@types/bun": "latest",
+    "typescript": "^7.0.2"
   },
   "peerDependencies": {
     "typescript": "^7"
